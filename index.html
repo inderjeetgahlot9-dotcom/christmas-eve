@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071b16"><title>Christmas Eve — A Magical Winter World</title><link rel="stylesheet" href="style.css"></head>
+<body><canvas id="world"></canvas>
+<div id="loading" class="overlay"><div class="portal">✦</div><p>Preparing your little Christmas world…</p></div>
+<div id="welcome" class="overlay hidden"><div class="welcome-card"><p class="eyebrow">A LITTLE WINTER MAGIC</p><h1>Christmas Eve</h1><p>Step through the portal and discover a cozy world full of surprises.</p><button id="enterBtn">Enter the magic ✧</button><small>Sound begins after you enter. Headphones recommended.</small></div></div>
+<header class="topbar"><div class="brand">✦ CHRISTMAS <span>EVE</span></div><div class="top-actions"><button id="soundBtn" class="glass">♫ Sound on</button><button id="helpBtn" class="glass">Explore guide</button></div></header>
+<aside class="hint glass">Drag to look around · Tap glowing objects to discover them</aside>
+<section id="guide" class="panel hidden"><button class="close" data-close="guide">×</button><p class="eyebrow">YOUR LITTLE GUIDE</p><h2>Explore the room</h2><p>Look around and tap the glowing objects.</p><ul><li><b>Christmas tree:</b> add ornaments and change its lights.</li><li><b>Gift boxes:</b> open each present.</li><li><b>Whiskers:</b> tap the cat for attention.</li><li><b>Fireplace:</b> enjoy the warm glow.</li></ul></section>
+<section id="interaction" class="panel hidden"><button class="close" data-close="interaction">×</button><p class="eyebrow">A CHRISTMAS DISCOVERY</p><h2 id="itemTitle">A little surprise</h2><p id="itemText"></p><div id="itemActions"></div></section><div id="toast"></div><footer>MADE WITH A LITTLE CHRISTMAS MAGIC ✦</footer><script type="module" src="main.js"></script></body></html>
